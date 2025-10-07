@@ -1,0 +1,12 @@
+POST http://127.0.0.1:8000/api/books
+Content-Type: application/json
+Accept: application/json
+
+{
+  "title": "Belajar Laravel",
+  "author": "Elvis",
+  "isbn": "978-602-9999-00-1",
+  "publisher": "OpenAI Press",
+  "year" : 2025
+}
+
